@@ -24,7 +24,7 @@ jobs:
           python -m venv .venv
           source .venv/bin/activate
           # The tap's fs dependency still imports pkg_resources.
-          pip install "setuptools<81" . hotglue-smoke-test==1.1.8
+          pip install "setuptools<81" . hotglue-smoke-test
 
       - name: Run smoke tests
         run: |
